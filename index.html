@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Weather App</h1>
+        <!-- search form -->
+        <form id="weatherForm">
+            <input type="text" id="locationInput" placeholder="Enter city (e.g. Delhi)" required />
+            <!-- <select id="unitSelect">
+                <option value="metric">Celsius</option>
+                <option value="us">Fahrenheit</option>
+            </select> -->
+            <div class="select-wrapper">
+                <select id="unitSelect">
+                    <option value="metric">
+                        Celsius °C
+                    </option>
+                    <option value="us">
+                        Fahrenheit °F
+                    </option>
+                </select>
+            </div>
+            <button type="submit">Search</button>
+        </form>
+        <!-- loading -->
+        <p id="loading" class="hidden">Loading...</p>
+        <!-- result -->
+        <div id="weatherResult" class="hidden"></div>
+        <p id="errorMessage" class="error hidden">
+            City not found
+        </p>
+
+    </div>
+
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>
